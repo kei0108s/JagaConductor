@@ -105,8 +105,8 @@ C++で算出した切断方向・角度をBlueprint側の切断処理に反映�
 |---|---|
 | 使用技術 | Blueprint、Procedural Mesh Component |
 | 保存場所 | `All/Content/Conductor/BP/Player/BP_Player` |
-| 関数名 | `MouseProcedurralMesh` |
-| イベント名 | `Ev_MouseProcedurralMesh` |
+| 関数名 | `MouseProceduralMesh` |
+| イベント名 | `Ev_MouseProceduralMesh` |
 
 ### 04-3. 切断処理の多重実行防止
 
