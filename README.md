@@ -171,7 +171,7 @@ C++で算出した切断方向・角度をBlueprint側の切断処理に反映�
 
 ## 05. ゲームの起動方法
 
-1. JagaConductor_GameBuild.zipをダウンロードしてください。
+1. JagaConductorPackage.zipをダウンロードしてください。
 2. ZIPファイルを展開してください。
 3. 展開したフォルダ内のゲーム実行ファイル（.exe）を起動してください。
 
