@@ -220,7 +220,7 @@ Do Onceを使用し、スコアの加算処理が一度だけ実行されるよ�
 | 項目 | 内容 |
 |---|---|
 | 使用技術 | Blueprint、Timeline、Lerp、Timer、Do Once |
-| 保存場所 | 確認後に記載 |
+| 保存場所 | /All/Game/Conductor/BP/Enemy/BP_Jagabat|
 | Blueprint名 | `BP_Jagabat` |
 | イベント名 | `Ev_StartMove`、`Ev_Attack`、`Ev_ApplyDamagePlayer`、`Ev_AddScore` |
 | 管理変数 | `StartLocation`、`TargetLocation`、`UpDownValue`、`AttackInterval` |
