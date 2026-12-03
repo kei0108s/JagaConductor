@@ -142,6 +142,9 @@ C++で算出した切断方向・角度をBlueprint側の切断処理に反映�
 | 保存場所 | `All/Content/Conductor/BP/Enemy/BP_Jagabat` |
 | イベント名 | `Ev_RequestSlice` |
 
+#### 切断処理の多重実行防止
+![切断処理の多重実行防止](./Docs/Images/PreventDuplicateSlice.png)
+
 ### 04-4. C++とBlueprintの役割分担
 
 #### 発生した課題
