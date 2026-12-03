@@ -110,10 +110,10 @@ C++で算出した切断方向・角度をBlueprint側の切断処理に反映�
 | 関数名 | `MouseProceduralMesh` |
 | イベント名 | `Ev_MouseProceduralMesh` |
 
-#Player側の切断要求
+#### Player側の切断要求
 ![Player側の切断要求](./Docs/Images/SliceRequest.png)
 
-#敵キャラクター側の切断処理
+#### 敵キャラクター側の切断処理
 ![敵キャラクター側の切断処理](./Docs/Images/SliceExecution.png)
 
 ### 04-3. 切断処理の多重実行防止
