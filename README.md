@@ -110,6 +110,12 @@ C++で算出した切断方向・角度をBlueprint側の切断処理に反映�
 | 関数名 | `MouseProceduralMesh` |
 | イベント名 | `Ev_MouseProceduralMesh` |
 
+#### Player側の切断要求
+![Player側の切断要求](./Docs/Images/SliceRequest.png)
+
+#### 敵キャラクター側の切断処理
+![敵キャラクター側の切断処理](./Docs/Images/SliceExecution.png)
+
 ### 04-3. 切断処理の多重実行防止
 
 #### 発生した問題
@@ -135,6 +141,9 @@ C++で算出した切断方向・角度をBlueprint側の切断処理に反映�
 | 使用技術 | Blueprint |
 | 保存場所 | `All/Content/Conductor/BP/Enemy/BP_Jagabat` |
 | イベント名 | `Ev_RequestSlice` |
+
+#### 切断処理の多重実行防止
+![切断処理の多重実行防止](./Docs/Images/PreventDuplicateSlice.png)
 
 ### 04-4. C++とBlueprintの役割分担
 
