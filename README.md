@@ -178,7 +178,47 @@ C++で算出した切断方向・角度をBlueprint側の切断処理に反映�
 
 また、後半ステージではマウスによる切断操作とは異なる方向キーギミックを取り入れ、ゲーム進行に応じて操作に変化を持たせました。
 
+### 04-6. 方向キーギミックの制御
 
+#### 実装内容
+
+後半ステージで使用する4拍構成のギミックをBlueprintで実装しました。
+
+DataTableを使用して各ノーツの開始座標と終了座標を管理し、取得したデータをもとにノーツの初期配置と移動処理を行っています。
+
+また、各ノーツの操作状態や進行状況を変数で管理し、操作可能なノーツを制御する処理を実装しました。
+
+#### 設計意図・技術的な工夫
+
+- ノーツの配置情報をDataTableで管理し、Blueprintの処理を変更せずに座標を調整できる構成にしました。
+- ロック用の変数を使用して操作可能なノーツを制御し、ギミックの進行順序を管理しました。
+- タイマーと操作状態の判定を組み合わせ、操作条件を満たしている間のみノーツの移動処理を実行する構成にしました。
+
+#### Blueprintの実装
+
+**DataTableによるノーツの配置・進行管理**
+
+![ノーツの配置・進行管理](./Docs/Images/NoteDataManagement.png)
+
+DataTableから各ノーツの座標情報を取得し、初期配置と進行状況に応じた参照データの更新を行っています。
+
+**ノーツの操作・移動制御**
+
+![1・2拍目の操作処理](./Docs/Images/NoteControl01.png)
+
+![3・4拍目の操作処理](./Docs/Images/NoteControl02.png)
+
+各ノーツの操作状態を判定し、タイマーを利用して移動処理を実行しています。
+
+#### 実装箇所
+
+| 項目 | 内容 |
+|---|---|
+| 使用技術 | Blueprint、UMG、DataTable、Timer |
+| 保存場所 | `/All/Game/Conductor/BP/WBP/WBP_BeatNotes` |
+| Blueprint名 | `WBP_BeatNotes` |
+| イベント名 | `Ev_SetDataTable`、`Ev_BeatRowNumberUpdate`、`Ev_FinishGuideLine`、`Ev_GuideLine1` ～ `Ev_GuideLine4` |
+| 管理変数 | `RowNumber`、`UpRowNumber`、`SecondLock`、`ThreeLock`、`FourLock` |
 
 ## 05. ゲームの起動方法
 
