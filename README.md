@@ -22,7 +22,7 @@
 
 ### ゲームのダウンロード
 
-[Windows版をダウンロード（GitHub Releases）](https://github.com/kei0108s/JagaConducter/releases/latest)
+[Windows版をダウンロード（GitHub Releases）](https://github.com/kei0108s/JagaConductor/releases/latest)
 
 ### ゲームプレイ動画
 
@@ -314,8 +314,7 @@ DataTableから各ノーツの座標情報を取得し、初期配置と進行�
 
 | ファイル名 | 内容 |
 |---|---|
-| JagaConductorPackage.zip | Unreal Engineプロジェクト・ソースコード一式 |
-| JagaConductor_GameBuild.zip | Windows用ゲームデータ |
+| JagaConductorPackage.zip | Windows用ゲームデータ |
 
 ## 08. ポートフォリオ
 
